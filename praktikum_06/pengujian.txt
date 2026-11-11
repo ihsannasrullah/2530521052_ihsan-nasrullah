@@ -1,0 +1,14 @@
+12 PENGUJIAN MODUL:
+1 Reguler UKT 5.000.000 -> biaya Rp5.000.000
+2 Beasiswa UKT 5.000.000 potongan 60% -> biaya Rp2.000.000
+3 NIM kosong -> ditolak parent constructor
+4 Semester 0 atau 15 -> ditolak parent constructor
+5 UKT -100 -> ditolak child constructor
+6 Potongan 120% -> ditolak child constructor
+7 NIM duplikat -> ditolak repository
+8 Edit Reguler menjadi Beasiswa pada NIM sama -> satu record
+9 Edit dengan NIM berbeda -> ditolak repository
+10 Hapus satu record -> record lain tetap ada
+11 Refresh selama session aktif -> data tetap ada
+12 Akses $m->nim langsung -> ditolak karena private
+Catat hasil aktual dan ambil screenshot setelah menjalankan setiap pengujian.

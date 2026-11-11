@@ -1,0 +1,14 @@
+TUGAS 1 - DIAGRAM CLASS
+             Mahasiswa (abstract)
+       nim, nama, prodi, semester
+       getNim(), getNama(), getProdi()
+          hitungBiaya(), getJenis()
+                    |
+          +---------+---------+
+          |                   |
+ MahasiswaReguler     MahasiswaBeasiswa
+ ukt                  ukt, potonganPersen
+ hitungBiaya()        hitungBiaya()
+ getJenis()           getJenis()
+
+Alasan: data umum diletakkan pada parent agar tidak digandakan; kedua child adalah jenis mahasiswa (is-a); aturan biaya berbeda sehingga hitungBiaya diimplementasikan masing-masing child. private hanya bisa diakses class pemilik, protected bisa diakses parent dan child tetapi bukan kode luar.
